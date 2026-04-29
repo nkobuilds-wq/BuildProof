@@ -1,0 +1,64 @@
+# BuildProof - How to Run
+
+## Node.js Installed ✅
+
+Node.js has been successfully installed on your system.
+
+## Quick Start
+
+### Method 1: Run the script
+
+**Double-click this file:**
+- `start.bat` (Windows batch file)
+
+### Method 2: Manual commands
+
+Open Command Prompt (cmd) and run:
+
+```batch
+cd C:\Users\aoawu\Downloads\BuildProof_Minimax_Handoff\buildproof
+set PATH=%PATH%;C:\Program Files\nodejs
+npm install
+npm run dev
+```
+
+### Method 3: PowerShell
+
+Open PowerShell and run:
+
+```powershell
+cd C:\Users\aoawu\Downloads\BuildProof_Minimax_Handoff\buildproof
+$env:PATH += ";C:\Program Files\nodejs"
+npm install
+npm run dev
+```
+
+## After Starting
+
+1. The server will start on **http://localhost:3000**
+2. Open your browser and go to that URL
+3. Explore the demo app with sample data
+
+## Pages Available
+
+| Page | URL |
+|------|-----|
+| Landing Page | http://localhost:3000 |
+| Dashboard | http://localhost:3000/dashboard |
+| Projects | http://localhost:3000/projects |
+| Client Portal | http://localhost:3000/client-portal |
+| Sign In | http://localhost:3000/sign-in |
+| Settings | http://localhost:3000/settings |
+
+## Demo Data Included
+
+- **Project**: East Legon Residence (BP-DEMO-001)
+- **Decisions**: 2 (1 pending approval, 1 approved)
+- **Variations**: 1 (submitted for approval)
+- **Payments**: 3 milestones (1 paid, 1 due, 1 overdue)
+- **Site Reports**: 2 reports
+- **Evidence**: 3 photos
+
+## Stopping the Server
+
+Press `Ctrl+C` in the terminal to stop the server.

@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 38 100% 97%;
+    --foreground: 222 47% 11%;
+  }
+
+  * {
+    @apply border-line;
+  }
+
+  body {
+    @apply bg-background text-ink font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-semibold;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface rounded-card shadow-card p-6;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-md font-medium transition-colors hover:bg-primary/90;
+  }
+
+  .btn-secondary {
+    @apply bg-surface border border-line text-ink px-6 py-3 rounded-md font-medium transition-colors hover:bg-line;
+  }
+
+  .btn-gold {
+    @apply bg-accent-gold text-white px-6 py-3 rounded-md font-medium transition-colors hover:bg-accent-gold/90;
+  }
+
+  .input {
+    @apply w-full px-4 py-3 border border-line rounded-md bg-surface text-ink placeholder:text-muted focus:outline-none focus:ring-2 focus:ring-accent-gold/30 focus:border-accent-gold transition-colors;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-ink mb-2;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium;
+  }
+
+  .badge-draft {
+    @apply bg-gray-100 text-gray-700;
+  }
+
+  .badge-pending {
+    @apply bg-amber-100 text-amber-800;
+  }
+
+  .badge-approved {
+    @apply bg-green-100 text-green-800;
+  }
+
+  .badge-rejected {
+    @apply bg-red-100 text-red-800;
+  }
+
+  .badge-overdue {
+    @apply bg-orange-100 text-orange-800;
+  }
+
+  .badge-paid {
+    @apply bg-emerald-100 text-emerald-800;
+  }
+
+  .table-header {
+    @apply bg-line/50 text-muted text-sm font-medium uppercase tracking-wide;
+  }
+
+  .table-cell {
+    @apply px-4 py-3 border-b border-line;
+  }
+
+  .sidebar-link {
+    @apply flex items-center gap-3 px-4 py-3 rounded-lg text-muted hover:text-ink hover:bg-line/50 transition-colors;
+  }
+
+  .sidebar-link-active {
+    @apply text-accent-gold bg-accent-gold/10 hover:text-accent-gold hover:bg-accent-gold/10;
+  }
+}
+
+/* Print styles for reports */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  body {
+    background: white;
+    font-size: 12pt;
+  }
+
+  .card {
+    box-shadow: none;
+    border: 1px solid #E5E7EB;
+  }
+}
